@@ -20,6 +20,7 @@
 | [0547-number-of-provinces](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1971-find-if-path-exists-in-graph](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/1971-find-if-path-exists-in-graph) |
 ## Depth-First Search
 |  |
@@ -55,4 +56,8 @@
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->
