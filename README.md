@@ -7,12 +7,14 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
+| [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 ## Hash Table
 |  |
 | ------- |
+| [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0997-find-the-town-judge](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
 ## Graph Theory
 |  |
@@ -30,6 +32,7 @@
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0547-number-of-provinces) |
+| [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0797-all-paths-from-source-to-target) |
@@ -41,6 +44,7 @@
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0547-number-of-provinces) |
+| [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0797-all-paths-from-source-to-target) |
@@ -69,4 +73,8 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0797-all-paths-from-source-to-target) |
+## Tree
+|  |
+| ------- |
+| [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 <!---LeetCode Topics End-->
