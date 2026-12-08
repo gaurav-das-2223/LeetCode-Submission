@@ -7,6 +7,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
 | [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0547-number-of-provinces) |
 | [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
@@ -62,6 +64,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
 ## Directed Acyclic Graph
@@ -77,4 +80,8 @@
 |  |
 | ------- |
 | [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
