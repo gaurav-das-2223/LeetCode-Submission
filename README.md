@@ -13,11 +13,13 @@
 | [0695-max-area-of-island](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0690-employee-importance](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0690-employee-importance) |
 | [0997-find-the-town-judge](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0997-find-the-town-judge) |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 ## Graph Theory
 |  |
 | ------- |
@@ -89,4 +91,8 @@
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
