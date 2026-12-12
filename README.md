@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
 | [0130-surrounded-regions](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
@@ -95,4 +96,12 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
