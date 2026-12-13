@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
 | [0130-surrounded-regions](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
@@ -104,4 +105,12 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
