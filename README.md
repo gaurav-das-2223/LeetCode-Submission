@@ -111,6 +111,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -119,4 +120,12 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0015-3sum) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
