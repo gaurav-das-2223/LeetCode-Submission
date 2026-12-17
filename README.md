@@ -85,6 +85,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0022-generate-parentheses) |
 | [0797-all-paths-from-source-to-target](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0797-all-paths-from-source-to-target) |
 ## Tree
 |  |
@@ -93,6 +94,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0022-generate-parentheses) |
 | [0542-01-matrix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0542-01-matrix) |
 ## Simulation
 |  |
@@ -112,6 +114,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0022-generate-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -128,4 +131,5 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
