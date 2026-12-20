@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0031-next-permutation) |
 | [0130-surrounded-regions](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
@@ -107,6 +108,7 @@
 | [0011-container-with-most-water](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0031-next-permutation) |
 ## Greedy
 |  |
 | ------- |
