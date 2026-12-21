@@ -10,6 +10,7 @@
 | [0015-3sum](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0033-search-in-rotated-sorted-array) |
 | [0130-surrounded-regions](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0463-island-perimeter) |
@@ -136,4 +137,8 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0022-generate-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/gaurav-das-2223/LeetCode-Submission/tree/master/0033-search-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
